@@ -1,0 +1,22 @@
+{
+  "name": "Easy Menu",
+  "short_name": "Easy Menu",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#865d39",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/TqHkndjH/patitour-2026-03-28-T002709-512.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.ibb.co/TqHkndjH/patitour-2026-03-28-T002709-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
